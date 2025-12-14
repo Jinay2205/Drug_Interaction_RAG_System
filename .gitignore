@@ -1,0 +1,9 @@
+backend/__pycache__
+backend/data/drugbank_interactions.json
+backend/env
+node_modules
+frontend/node_modules
+backend/results/
+*.log
+backend/results/
+*.log
